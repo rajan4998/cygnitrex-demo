@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="//cygnitrex.com/blog/main-sitemap.xsl"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+	<sitemap>
+		<loc>https://cygnitrex.com/blog/post-sitemap.xml</loc>
+		<lastmod>2026-03-17T16:06:10+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>https://cygnitrex.com/blog/page-sitemap.xml</loc>
+		<lastmod>2026-03-15T14:53:33+00:00</lastmod>
+	</sitemap>
+	<sitemap>
+		<loc>https://cygnitrex.com/blog/category-sitemap.xml</loc>
+		<lastmod>2026-03-17T16:06:10+00:00</lastmod>
+	</sitemap>
+</sitemapindex>
